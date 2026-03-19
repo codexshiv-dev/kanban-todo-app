@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TO DO LIST</title>
+    <link rel="stylesheet" href="../src/css/style.css" />
+  </head>
+  <body>
+    <main>
+      <nav>
+        <h2>Lanban board</h2>
+        <button id="toggle-modal">Add new Task</button>
+      </nav>
+      <section>
+        <div id="to-do" class="task-column">
+          <div class="header">
+            <h3>To Do</h3>
+            <h3 class="right">Count</h3>
+          </div>
+
+          <!-- <div draggable="true" class="task">
+            <h2>task1</h2>
+            <p>descripttion</p>
+            <button>delete</button>
+          </div> -->
+        </div>
+        <div id="progress" class="task-column">
+          <div class="header">
+            <h3>In Progress</h3>
+            <h3 class="right">Count</h3>
+          </div>
+        </div>
+        <div id="done" class="task-column">
+          <div class="header">
+            <h3>Done</h3>
+            <h3 class="right">Count</h3>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- modal section -->
+    <div id="modal" class="modal add-new-task">
+      <div class="bg"></div>
+      <div class="center">
+        <input type="text" id="title-input" placeholder="task title" />
+        <textarea
+          name="description"
+          placeholder="write short description"
+          id="description-input"></textarea>
+        <button id="new-task" class="add-task-btn">Add task</button>
+      </div>
+    </div>
+    <script src="../src/js/script.js"></script>
+  </body>
+</html>
